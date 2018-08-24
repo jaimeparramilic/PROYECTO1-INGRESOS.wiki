@@ -1,1 +1,3 @@
 Esta página presenta el inventario de controladores y sus documentos asociados
+
+* [AccountController.cs](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/syncfusion_payc/syncfusion_payc/Controllers/): Controlador para la gestión de cuentas de usuario, proviene de la implementación de la clase owin de microsoft. [Documentación](https://docs.microsoft.com/en-us/aspnet/aspnet/overview/owin-and-katana/owin-startup-class-detection)
