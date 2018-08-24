@@ -1,0 +1,1 @@
+Esta página presenta el inventario de clases de objetos asociadas al proyecto (que no extienden la clase controlador)
