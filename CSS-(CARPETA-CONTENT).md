@@ -1,0 +1,1 @@
+Esta página presenta el inventario de los scripts css asociados al proyecto
