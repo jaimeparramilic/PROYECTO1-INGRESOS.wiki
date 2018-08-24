@@ -1,0 +1,1 @@
+Esta página presenta el inventario de vistas asociadas al proyecto
