@@ -1,1 +1,3 @@
 Esta página presenta el modelo de datos asociado al proyecto
+* [Diccionario de datos](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/syncfusion_payc/syncfusion_payc/Documentaci%C3%B3n/Modelo%20de%20datos/Modelo%20documentaci%C3%B3n%20modelo%20de%20datos.docx): Incluye la información sobre el significado de las tablas y cada uno de sus campos.
+* [Modelo de datos en VISIO](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/syncfusion_payc/syncfusion_payc/Documentaci%C3%B3n/Modelo%20de%20datos/Modelo%20de%20datos%20y%20flujos%20de%20uso%20V11.vsdx): Presenta el diagrama de entidad relación asociado a la base de datos de la aplicación.
