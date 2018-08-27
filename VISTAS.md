@@ -1,4 +1,4 @@
-Esta página presenta el inventario de vistas asociadas al proyecto
+Esta página presenta el inventario de directorios de directorios asociados a las vistas.
 
 * [Account](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/tree/master/syncfusion_payc/syncfusion_payc/Views/Account):Incluye las vistas para la gestión básica de cuentas de usuario en MVC con OWIN. [Ver link](https://weblog.west-wind.com/posts/2015/Apr/29/Adding-minimal-OWIN-Identity-Authentication-to-an-Existing-ASPNET-MVC-Application)
 
