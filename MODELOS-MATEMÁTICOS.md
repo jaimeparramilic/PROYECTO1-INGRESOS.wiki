@@ -1,1 +1,3 @@
 Esta página presenta el inventario de vistas asociadas al proyecto
+
+* [Formulación detallada valor a facturar](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/syncfusion_payc/syncfusion_payc/Documentaci%C3%B3n/Modelos%20matem%C3%A1ticos/Formulaci%C3%B3n%20detallada%20valor%20a%20facturar%20v2.docx): Documento con la descripción matemática de las ecuaciones que definen el valor a facturar.
