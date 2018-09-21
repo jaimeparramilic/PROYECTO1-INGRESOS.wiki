@@ -5,3 +5,5 @@ https://stackoverflow.com/questions/20048486/http-error-500-19-and-error-code-0x
 EL ARCHIVO DE LA VERSIÓN LOCAL DE LA MÁQUINA DE JAIME PARRA ESTA EN EL SIGUIENTE LINK
 
 https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/applicationHost.config
+
+Cambios a realizar en el archivo "applicationHost.config":
