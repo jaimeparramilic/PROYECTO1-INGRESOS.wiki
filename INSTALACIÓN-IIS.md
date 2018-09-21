@@ -8,3 +8,6 @@ https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/applicationHos
 
 Cambios a realizar en el archivo "applicationHost.config":
 https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/DOCUMENTACION%20ERROR%20500.19-applicationHost.TXT
+
+SI HAY QUE RECUPERAR LOS ARCHIVOS DE applicationHost.config
+https://stackoverflow.com/questions/14844293/command-to-rebuild-applicationhost-config-in-iis-7
