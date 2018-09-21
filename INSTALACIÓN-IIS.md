@@ -11,3 +11,5 @@ https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/blob/master/DOCUMENTACION%
 
 SI HAY QUE RECUPERAR LOS ARCHIVOS DE applicationHost.config
 https://stackoverflow.com/questions/14844293/command-to-rebuild-applicationhost-config-in-iis-7
+
+EN EL SERVIDOR WEB HA SIDO NECESARIO EJECUTAR LA Defaultapppoool con el usuario director_analitica para que el script de R se ejecute
