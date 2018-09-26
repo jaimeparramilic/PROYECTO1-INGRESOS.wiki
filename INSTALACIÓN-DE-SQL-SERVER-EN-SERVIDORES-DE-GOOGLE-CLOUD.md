@@ -8,3 +8,4 @@
 
 1.4. **Nota: No olvidar crear una contraseña para el usuario sa (super admin) durante la instalación**
 
+1.5 habilitar puertos TCP **1433** y **1434** en el firewall de windows https://www.vultr.com/docs/how-to-open-a-port-in-windows-firewall-on-windows-server-2012 y en el firewall de google cloud https://cloud.google.com/vpc/docs/firewalls
