@@ -14,4 +14,4 @@
 
 1.7. Habilitar la conexión remota al sql server https://blogs.msdn.microsoft.com/walzenbach/2010/04/14/how-to-enable-remote-connections-in-sql-server-2008/
 
-1.8. Apuntar el puerto 1433 a la instancia de la base de datos.
+1.8. Apuntar el puerto 1433 a la instancia de la base de datos desde el management para toda IP como al final del siguiente link https://blogs.msdn.microsoft.com/walzenbach/2010/04/14/how-to-enable-remote-connections-in-sql-server-2008/
