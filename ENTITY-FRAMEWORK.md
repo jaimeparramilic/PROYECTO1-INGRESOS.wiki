@@ -1,0 +1,3 @@
+* En el siguiente link esta un tutorial para la creación de aplicaciones tipo MVC haciendo uso de entity framwork. https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
+
+* Cuando se modifique alguna tabla de la base de datos, la misma tabla en el modelo de entity framework que esta en la aplicación debe ser eliminada e incluida de nuevo, sino, la aplicación generará errores.
