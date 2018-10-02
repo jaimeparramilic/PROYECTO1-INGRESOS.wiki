@@ -1,0 +1,1 @@
+En ese link se puede ver la forma de listar archivos en un directorio para ser volcados a un txt. https://support.microsoft.com/en-us/help/196158/how-to-create-a-text-file-list-of-the-contents-of-a-folder
