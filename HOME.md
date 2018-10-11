@@ -1,9 +1,7 @@
 * [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/Hom)
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
-* MODELOS
 * [MODELO DE DATOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELO-DE-DATOS)
 * [MODELOS MATEMÁTICOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELOS-MATEM%C3%81TICOS)
-* INSTALACION
 * [SQL](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/INSTALACI%C3%93N-DE-SQL-SERVER-EN-SERVIDORES-DE-GOOGLE-CLOUD)
 * [IIS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/INSTALACI%C3%93N-IIS)
 * [R](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/Instalaci%C3%B3n-R)
