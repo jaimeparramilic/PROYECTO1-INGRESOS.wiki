@@ -1,3 +1,4 @@
+![AngularJS](https://angularjs.org//img/AngularJS-large.png)
 
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * MODELOS
