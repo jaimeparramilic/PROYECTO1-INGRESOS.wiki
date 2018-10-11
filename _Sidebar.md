@@ -1,4 +1,4 @@
-![AngularJS](https://angularjs.org//img/AngularJS-large.png)
+![AngularJS](https://cdn.crunchify.com/wp-content/uploads/2013/03/JavaScript-HTML5-and-CSS-Crunchify-Tutorials.png)
 
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * MODELOS
