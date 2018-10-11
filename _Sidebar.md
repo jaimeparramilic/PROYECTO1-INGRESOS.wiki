@@ -1,4 +1,4 @@
-![AngularJS](https://cdn.crunchify.com/wp-content/uploads/2013/03/JavaScript-HTML5-and-CSS-Crunchify-Tutorials.png)
+![AngularJS](https://www.ucr.ac.cr/medios/fotos/2012/RS30504_Logos_web-scr-00-nov-99.jpg)
 
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * MODELOS
