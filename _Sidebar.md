@@ -1,4 +1,4 @@
-![AngularJS](https://www.ucr.ac.cr/medios/fotos/2012/RS30504_Logos_web-scr-00-nov-99.jpg)
+![AngularJS](https://cdn-images-1.medium.com/max/2000/1*OF0xEMkWBv-69zvmNs6RDQ.gif)
 
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * MODELOS
