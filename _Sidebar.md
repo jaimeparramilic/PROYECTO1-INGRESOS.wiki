@@ -9,9 +9,11 @@
   * [IIS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/INSTALACI%C3%93N-IIS)
   * [R](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/Instalaci%C3%B3n-R)
 * [JAVASCRIPT (CARPETA SCRIPTS)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/JAVASCRIPTS-(CARPETA-SCRIPTS))
+  * [CSS (CARPETA CONTENIDOS)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CSS-(CARPETA-CONTENT))
+  * [VISTAS CSHTML](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/VISTAS)
 * [UTILIDADES (CLASES DE OBJETOS EN C#)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/UTILIDADES)
-* [CSS (CARPETA CONTENIDOS)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CSS-(CARPETA-CONTENT))
-* [VISTAS CSHTML](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/VISTAS)
+
+
 * [TECLADO EN SYNCFUSION](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/TECLADO-EN-SYNCFUSION)
 
 
