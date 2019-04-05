@@ -10,4 +10,4 @@
 * [VISTAS CS HTML](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/VISTAS)
 * [UTILIDADES (CLASES DE OBJETOS EN C#)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/UTILIDADES)
 * [TTECLADO EN SYNCFUSION](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/TECLADO-EN-SYNCFUSION)
-* [ENTITY FRAMEWORK] (https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/ENTITY-FRAMEWORK)
+* [ENTITY FRAMEWORK](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/ENTITY-FRAMEWORK)
