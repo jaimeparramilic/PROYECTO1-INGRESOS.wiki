@@ -1,4 +1,4 @@
-* [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/-Home-)
+* [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/--HOME--)
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * [MODELO DE DATOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELO-DE-DATOS)
 * [MODELOS MATEMÁTICOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELOS-MATEM%C3%81TICOS)
