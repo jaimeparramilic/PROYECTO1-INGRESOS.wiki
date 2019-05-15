@@ -1,5 +1,5 @@
 ![AngularJS](https://cdn-images-1.medium.com/max/2000/1*OF0xEMkWBv-69zvmNs6RDQ.gif)
-* [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/Hom)
+* [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/HOME)
 * [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 * MODELOS
   * [MODELO DE DATOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELO-DE-DATOS)
