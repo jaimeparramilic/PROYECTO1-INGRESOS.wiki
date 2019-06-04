@@ -1,1 +1,2 @@
 1. Si durante el "PUSH" ocurre el error "Falta: the remote hung up unexpectedly" es posible que este relacionado con el tamaño máximo para el buffer. https://stackoverflow.com/questions/15240815/git-fatal-the-remote-end-hung-up-unexpectedly
+2. En esta wiki estan los temas relacionados con la instalación en visual https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/GIT-Y-VISUAL-STUDIO
