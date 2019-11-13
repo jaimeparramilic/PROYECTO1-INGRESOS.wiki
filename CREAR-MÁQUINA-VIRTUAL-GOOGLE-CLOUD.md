@@ -6,3 +6,4 @@
 6. Instalar SQL Server -> [Instalar sql server en google cloud](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/INSTALACI%C3%93N-DE-SQL-SERVER-EN-SERVIDORES)
 7. Instalar On premises data gateway de microsoft y poner la contraseña de comercial@desarollopayc2.onmicrosoft.com
 8. Abrir puertos de SQL en google cloud y firewall
+9. Instalar IIS con todas las opciones
