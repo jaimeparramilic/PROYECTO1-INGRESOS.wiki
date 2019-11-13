@@ -4,3 +4,5 @@
 4. Dar click en "Permitir tráfico http/https"  
 5. Dar click en redes y crear una IP externa no efímera.
 6. Instalar SQL Server -> [Instalar sql server en google cloud](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/INSTALACI%C3%93N-DE-SQL-SERVER-EN-SERVIDORES-DE-GOOGLE-CLOUD)
+7. Instalar On premises data gateway de microsoft y poner la contraseña de comercial@desarollopayc2.onmicrosoft.com
+8. Abrir puertos de SQL en google cloud y firewall
