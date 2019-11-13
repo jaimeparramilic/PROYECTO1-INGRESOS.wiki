@@ -1,5 +1,5 @@
 1. Seleccionar la opción Compute Engine en el Menú Lateral izquierdo.
-2. Dar click en la opción crear VM
+2. Dar click en la opción crear VM ([Crear máquina](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CREAR-M%C3%81QUINAS-VIRTUALES-GOOGLE)
 3. Seleccionar la ubicación, cantidad de cores, sistema operativo y ram.
 4. Dar click en "Permitir tráfico http/https"  
 5. Dar click en redes y crear una IP externa no efímera.
